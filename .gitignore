@@ -1,0 +1,18 @@
+# Binaries
+dlz
+dlz-*
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, coverage, and profiling outputs
+*.test
+*.out
+coverage.out
+*.prof
+
+# Go workspace files
+go.work
+go.work.sum
